@@ -2,7 +2,7 @@
 
 | Game | Repository | Play | Kind | Brief |
 | --- | --- | --- | --- | --- |
-| Thinking Fox | [npsquared/thinking-fox](https://github.com/npsquared/thinking-fox) | https://npsquared.github.io/thinking-fox/ | Top-down pixel art maths adventure for ages 5+ | [thinking-fox.md](thinking-fox.md) |
+| Thinking Fox | [npsquared/thinking-fox](https://github.com/npsquared/thinking-fox) | https://thinkingfox.npsquared.online/ | Top-down pixel art maths adventure for ages 5+ | [thinking-fox.md](thinking-fox.md) |
 | Pocket Snake | [npsquared/PocketSnake](https://github.com/npsquared/PocketSnake) | https://npsquared.github.io/PocketSnake/ | Snake on a retro LCD handheld screen | |
 | Brick Game 9999 | [npsquared/BrickGame9999](https://github.com/npsquared/BrickGame9999) | https://npsquared.github.io/BrickGame9999/ | Falling-blocks puzzle, retro LCD | |
 | Xs and Os | [npsquared/XsOs](https://github.com/npsquared/XsOs) | https://npsquared.github.io/XsOs/ | Tic-tac-toe, retro LCD | |

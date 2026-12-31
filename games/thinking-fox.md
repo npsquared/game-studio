@@ -4,7 +4,8 @@ A cosy 16-bit pixel art adventure that teaches maths to children aged 5 to 8 (ki
 grade 2). Fip the fox explores from above and solves number puzzles to help friends.
 
 - Repository: [npsquared/thinking-fox](https://github.com/npsquared/thinking-fox)
-- Live: https://npsquared.github.io/thinking-fox/ (any merge to `main` goes live)
+- Live: https://thinkingfox.npsquared.online/ (GitHub Pages with a custom domain; `CNAME` sets it, DNS is in Cloudflare). Any merge to `main` goes live.
+- Visitor counting (GoatCounter + Cloudflare Web Analytics, cookie-free) runs only on that address, in the "counting visits" block of `source/head.html`.
 
 ## Pillars
 
