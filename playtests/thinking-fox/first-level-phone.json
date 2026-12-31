@@ -1,0 +1,64 @@
+{
+  "viewport": [
+    480,
+    590
+  ],
+  "touch": true,
+  "steps": [
+    {
+      "visible": "#play"
+    },
+    {
+      "capture": "title"
+    },
+    {
+      "tap": "#play"
+    },
+    {
+      "expectState": {
+        "mode": "story"
+      }
+    },
+    {
+      "capture": "story"
+    },
+    {
+      "tap": "#skip"
+    },
+    {
+      "expectState": {
+        "mode": "trail"
+      }
+    },
+    {
+      "capture": "trail"
+    },
+    {
+      "tap": "#stops > :first-child"
+    },
+    {
+      "expectState": {
+        "mode": "play",
+        "hearts": 5
+      }
+    },
+    {
+      "capture": "level-one"
+    },
+    {
+      "tap": [
+        "#game",
+        0.7,
+        0.5
+      ]
+    },
+    {
+      "expectState": {
+        "mode": "play"
+      }
+    },
+    {
+      "capture": "after-tap"
+    }
+  ]
+}
