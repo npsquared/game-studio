@@ -1,7 +1,12 @@
 # Thinking Fox
 
-A cosy 16-bit pixel art adventure that teaches maths to children aged 5 to 8 (kindergarten to
-grade 2). Fip the fox explores from above and solves number puzzles to help friends.
+A cosy 16-bit pixel art school adventure that teaches math to children from kindergarten to
+grade 2 (Ontario curriculum), with a parents' corner for their grown-ups. Fip the fox walks the
+halls of Maple Hollow School and fixes each room with math. Reading comes later, in the Library.
+
+The game's design lives in its own repository: [docs/GDD.md](https://github.com/npsquared/thinking-fox/blob/main/docs/GDD.md)
+(pillars, features, milestones, decisions) and [docs/math-map.md](https://github.com/npsquared/thinking-fox/blob/main/docs/math-map.md).
+Change those, not this brief, when the design changes; this page keeps only what the studio needs.
 
 - Repository: [npsquared/thinking-fox](https://github.com/npsquared/thinking-fox)
 - Live: https://thinkingfox.npsquared.online/ (GitHub Pages with a custom domain; `CNAME` sets it, DNS is in Cloudflare). Any merge to `main` goes live.
@@ -9,17 +14,11 @@ grade 2). Fip the fox explores from above and solves number puzzles to help frie
 
 ## Pillars
 
-1. **The maths is the play.** Number logs are as long as their number; laying the right ones
-   bridges a river. No quiz screens bolted onto a different game.
-2. **Top-down, not a platformer.** The side-view jumping version was rejected. No blocks to
-   bump, no stomping, no coins in the air.
-3. **Kind to small players.** Few words, big pictures, a cheerful storyteller voice, and a
-   speaker button that reads any question. A wrong answer costs a heart, then shows a picture
-   hint. Out of hearts: back to the last checkpoint with full hearts, keeping what was found.
-4. **Finger first on touch.** A finger guides Fip (a 5-year-old couldn't use a joystick). The
-   question card stays compact and out of the middle of the field.
-5. **No sign-up, ever (for now).** Saves live in the browser under the key `foxmetic` (the
-   game's old name), so don't rename it or players lose progress.
+Full wording in the GDD. In short: the math is the play (cubes, rods, snacks, coins, never a quiz
+bolted on); a school kids recognise, with original characters; kind to small players (every line
+spoken, hints after a wrong answer, no timers); finger first on touch; parents trust it (no
+sign-up, saves stay in the browser under the key `foxmetic`, which must never be renamed);
+top-down, never a platformer.
 
 ## How it's built
 
@@ -46,15 +45,13 @@ screenshots it prints, not just PASS.
 
 ## Story and roadmap
 
-Why does Ellie the elephant keep sneezing? Glowing fluff leads through four worlds of seven
-levels each, to Dandy, a lonely dande-lion whose mane sheds fluff when Dandy sighs. No villain.
+The story is *The 100th Day Mystery*: marbles keep vanishing from the class Counting Jar, the clues
+lead room to room, and a tiny fallen star needs 100 marbles' worth of glow to get home. It replaces
+the jungle story of the first version (decision D-006 and D-010 in the GDD).
 
-| World | Skill | Idea | Status |
-| --- | --- | --- | --- |
-| 1 Jungle Islands | Addition | Join logs to bridge rivers | Built and live |
-| 2 Frosty Hills | Subtraction | Warm stones melt ice off logs; light 7 lanterns; Hazel the hedgehog | Not started |
-| 3 Blossom Valley | Multiplication | Bundles of equal logs; build a balloon; Bea the bee | Not started |
-| 4 Cloud Mountain | Division | Share equally; Cloudia the cloud sheep | Not started |
-
-Finale: 10 star cakes for 9 friends leaves one over, so someone is missing (Dandy). Then 20
-marshmallows for 10 friends, 2 each.
+| Milestone | What | Status |
+| --- | --- | --- |
+| Jungle Islands (first version) | Seven adding levels with number logs | Live; retired when the school opens |
+| M1, test slice | School map, Block Corner (counting), Snack Time (taking away), parents' corner | Designed |
+| M2, the school opens | Classroom (adding with number rods), story pages, printables | Planned |
+| M3, the 100th day | Gym, School Store, Art Room, finale | Planned |
